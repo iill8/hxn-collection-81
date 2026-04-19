@@ -1,0 +1,52 @@
+{
+  "name": "deployment",
+  "title": "部署记录",
+  "schemas": [
+    {
+      "name": "repository",
+      "title": "仓库名称",
+      "type": "String"
+    },
+    {
+      "name": "branch",
+      "title": "分支",
+      "type": "String"
+    },
+    {
+      "name": "commit",
+      "title": "Commit ID",
+      "type": "String"
+    },
+    {
+      "name": "status",
+      "title": "状态",
+      "type": "String"
+    },
+    {
+      "name": "environment",
+      "title": "环境",
+      "type": "String"
+    },
+    {
+      "name": "deployTime",
+      "title": "部署时间",
+      "type": "DateTime",
+      "format": "timestamp-ms"
+    },
+    {
+      "name": "duration",
+      "title": "部署时长",
+      "type": "Number"
+    },
+    {
+      "name": "progress",
+      "title": "进度",
+      "type": "Number"
+    },
+    {
+      "name": "logs",
+      "title": "日志",
+      "type": "MultiLineString"
+    }
+  ]
+}
